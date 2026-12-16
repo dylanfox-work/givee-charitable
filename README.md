@@ -9,6 +9,4 @@ Nonprofit projects making giving more accessible.
 
 [Organization](https://giveecharitable.org) · [Dylan’s portfolio](https://dylanfox.work)
 
-This is a public product showcase. Application source code stays private.
-
 © 2026 Dylan Fox. All rights reserved.
